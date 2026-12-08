@@ -7,8 +7,3 @@ Aqui vou colocar os CRUDs que faço durante meus estudos de Análise e Desenvolv
 ## Projetos
 
 - Cadastro de Produtos — em andamento
-
-## Tecnologias
-
-- Linguagem C
-- Git e GitHub
