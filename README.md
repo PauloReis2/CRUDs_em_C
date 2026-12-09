@@ -6,4 +6,4 @@ Aqui vou colocar os CRUDs que faço durante meus estudos de Análise e Desenvolv
 
 ## Projetos
 
-- Cadastro de Produtos — em andamento
+- Cadastro de Produtos — concluído
